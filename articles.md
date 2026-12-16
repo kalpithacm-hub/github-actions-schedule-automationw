@@ -1,9 +1,9 @@
 # Latest Articles from dev.to
 
-Updated on: 2026-12-16 01:46:50.354976
+Updated on: 2026-12-16 16:31:43.970339
 
+- [What Happens When 1,000 People Show Up?](https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m)
 - [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91)
-- [How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?](https://dev.to/gde/how-do-you-diagnose-a-headless-cypress-session-that-never-reaches-a-test-43d3)
-- [A Strands Agents Hello World on Gemma 4, From a 4 GB Laptop GPU](https://dev.to/gde/a-strands-agents-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-47a0)
-- [Help us Develop a Resource List API for Developers!](https://dev.to/devengers/help-us-develop-a-resource-list-api-for-developers-16hm)
-- [music monday](https://dev.to/necoz/music-monday-3ifp)
+- [Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval](https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid)
+- [No Flights Found, or Did One Search Source Never Answer?](https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2)
+- [Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity](https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6)
