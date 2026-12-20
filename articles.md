@@ -1,9 +1,9 @@
 # Latest Articles from dev.to
 
-Updated on: 2026-12-19 11:16:59.615255
+Updated on: 2026-12-20 11:26:17.934080
 
 - [What was your win this week?!](https://dev.to/devteam/what-was-your-win-this-week-4nn1)
+- [Benchmarking Gemini Decision 2 vs. Decision 1](https://dev.to/gde/benchmarking-gemini-decision-2-vs-decision-1-1eni)
 - [Postgres Is Healthy. Can My Agent Use Its Database Yet?](https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133)
-- [How SynthID hides a watermark in AI text (and why it skips code)](https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d)
-- [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91)
-- [Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans](https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf)
+- [What Happens When 1,000 People Show Up?](https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m)
+- [Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered](https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb)
