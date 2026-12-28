@@ -1,6 +1,6 @@
 # Latest Articles from dev.to
 
-Updated on: 2026-12-27 12:26:25.617658
+Updated on: 2026-12-28 15:15:10.148802
 
 - [I'm going on parental leave](https://dev.to/ben/im-going-on-parental-leave-41kg)
 - [What was your win this week?!](https://dev.to/devteam/what-was-your-win-this-week-4nn1)
